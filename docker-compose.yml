@@ -1,0 +1,42 @@
+services:
+  tracker:
+    build: .
+    volumes:
+      # Mount config, cookies, and browser profile from host
+      - ./config.json:/app/config.json
+      - ./cookies.json:/app/cookies.json
+      - ./cookies.txt:/app/cookies.txt
+      - ./.pw-profile:/app/.pw-profile
+    # Override command for different modes:
+    #
+    # Run tracker (default):
+    #   docker compose up tracker
+    #
+    # Check specific pincode/product:
+    #   docker compose run tracker python tracker_browser.py --persistent --headless --pincode 110016 --product-id W43LJO349E
+    #
+    # Refresh cookies (headless - works if no CAPTCHA):
+    #   docker compose run tracker python refresh_cookies.py --headless --wait-seconds 5
+    #
+    # Discover stores for a pincode:
+    #   docker compose run tracker python discover_stores.py --range 132001-132001 --pincode 132001
+    command: ["python", "tracker_browser.py", "--persistent", "--headless"]
+
+  # Periodic checker - runs every 5 minutes
+  tracker-cron:
+    build: .
+    volumes:
+      - ./config.json:/app/config.json
+      - ./cookies.json:/app/cookies.json
+      - ./cookies.txt:/app/cookies.txt
+      - ./.pw-profile:/app/.pw-profile
+    entrypoint: ["/bin/sh", "-c"]
+    command:
+      - |
+        while true; do
+          echo "=== Run started at $$(date) ==="
+          python tracker_browser.py --persistent --headless
+          echo "=== Sleeping 300s ==="
+          sleep 300
+        done
+    restart: unless-stopped

@@ -1,0 +1,292 @@
+[
+  {
+    "name": "deviceId",
+    "value": "s%3A773fe391-0d8d-4a66-bc14-7a003da237ef.y1Bj5tMgaAWzep7B4H6Jt7ggCQe%2FXC80XQTPbtCNMq8",
+    "domain": "www.swiggy.com",
+    "path": "/",
+    "expires": 1773396806.937515,
+    "httpOnly": true,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "tid",
+    "value": "s%3Af7b0e88a-0bba-4c98-a8c5-a8ba080b87e0.ZskZE1Z8s1YkqyfNCIq8MEaE2xDGWxoLqM9dH%2FBB3W4",
+    "domain": "www.swiggy.com",
+    "path": "/",
+    "expires": 1773396806.937706,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "sid",
+    "value": "s%3Apn37f6ce-75a8-4979-81d6-ccc38913395b.FZMUrvggwRyMVcdQJ%2BeujroTSebDVhfIvPsCYIxr7uo",
+    "domain": "www.swiggy.com",
+    "path": "/",
+    "expires": 1770808406.937784,
+    "httpOnly": true,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "versionCode",
+    "value": "1200",
+    "domain": "www.swiggy.com",
+    "path": "/",
+    "expires": 1773396806.937888,
+    "httpOnly": true,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "platform",
+    "value": "web",
+    "domain": "www.swiggy.com",
+    "path": "/",
+    "expires": 1773396806.937923,
+    "httpOnly": true,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "subplatform",
+    "value": "mweb",
+    "domain": "www.swiggy.com",
+    "path": "/",
+    "expires": 1773396806.937958,
+    "httpOnly": true,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "statusBarHeight",
+    "value": "0",
+    "domain": "www.swiggy.com",
+    "path": "/",
+    "expires": 1773396806.937993,
+    "httpOnly": true,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "bottomOffset",
+    "value": "0",
+    "domain": "www.swiggy.com",
+    "path": "/",
+    "expires": 1773396806.938028,
+    "httpOnly": true,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "genieTrackOn",
+    "value": "false",
+    "domain": "www.swiggy.com",
+    "path": "/",
+    "expires": 1773396806.938087,
+    "httpOnly": true,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "isNative",
+    "value": "false",
+    "domain": "www.swiggy.com",
+    "path": "/",
+    "expires": 1773396806.938157,
+    "httpOnly": true,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "openIMHP",
+    "value": "false",
+    "domain": "www.swiggy.com",
+    "path": "/",
+    "expires": 1773396806.938207,
+    "httpOnly": true,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "isImBottomBarXpEnabled",
+    "value": "s%3Atrue.e48T%2B1OIqhnOplwfDLfBpm6ciWJemq9CxKQOhhXd4VA",
+    "domain": "www.swiggy.com",
+    "path": "/",
+    "expires": 1773396806.138437,
+    "httpOnly": true,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "webBottomBarHeight",
+    "value": "64",
+    "domain": "www.swiggy.com",
+    "path": "/",
+    "expires": 1773396806.138469,
+    "httpOnly": true,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_gcl_au",
+    "value": "1.1.229764824.1770804251",
+    "domain": ".swiggy.com",
+    "path": "/",
+    "expires": 1778580251,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_ga",
+    "value": "GA1.1.255626518.1770804251",
+    "domain": ".swiggy.com",
+    "path": "/",
+    "expires": 1805364806.461259,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_fbp",
+    "value": "fb.1.1770804251756.316331285153507853",
+    "domain": ".swiggy.com",
+    "path": "/",
+    "expires": 1778580806,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "moe_uuid",
+    "value": "3bb927b5-f54f-4305-bc8d-1953b6472b6e",
+    "domain": ".swiggy.com",
+    "path": "/",
+    "expires": 1805364808.507959,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "addressId",
+    "value": "s%3A.4Wx2Am9WLolnmzVcU32g6YaFDw0QbIBFRj2nkO7P25s",
+    "domain": "www.swiggy.com",
+    "path": "/",
+    "expires": 1773396806.138326,
+    "httpOnly": true,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "ally-on",
+    "value": "false",
+    "domain": "www.swiggy.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": true,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "strId",
+    "value": "",
+    "domain": "www.swiggy.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": true,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "LocSrc",
+    "value": "s%3AswgyUL.Dzm1rLPIhJmB3Tl2Xs6141hVZS0ofGP7LGmLXgQOA7Y",
+    "domain": "www.swiggy.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": true,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "lat",
+    "value": "s%3A28.6327426.aPaOmz2xcwidB7owgCID%2F422WizhcxAByk6le2RK7XU",
+    "domain": "www.swiggy.com",
+    "path": "/",
+    "expires": 1773396806.138227,
+    "httpOnly": true,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "lng",
+    "value": "s%3A77.2195969.zfal%2BnnHT1wVSKGeHH5e8eSEQr5skAKZkllP%2FVYWYik",
+    "domain": "www.swiggy.com",
+    "path": "/",
+    "expires": 1773396806.13826,
+    "httpOnly": true,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "address",
+    "value": "s%3ANew%20Delhi%2C%20Delhi%20110001%2C%20India.cUgkue5x1t8IicGrZxp3bH3LbpAnzqKsm4ObT8p5CNc",
+    "domain": "www.swiggy.com",
+    "path": "/",
+    "expires": 1773396806.138293,
+    "httpOnly": true,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "userLocation",
+    "value": "%7B%22address%22%3A%22New%20Delhi%2C%20Delhi%20110001%2C%20India%22%2C%22lat%22%3A28.6327426%2C%22lng%22%3A77.2195969%2C%22id%22%3A%22%22%2C%22annotation%22%3A%22other%22%2C%22name%22%3A%22%22%7D",
+    "domain": "www.swiggy.com",
+    "path": "/",
+    "expires": 1773396806.138401,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_ga_8N8XRG907L",
+    "value": "GS2.1.s1770804251$o1$g1$t1770804806$j42$l0$h0",
+    "domain": ".swiggy.com",
+    "path": "/",
+    "expires": 1805364806.26127,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_ga_0XZC5MS97H",
+    "value": "GS2.1.s1770804251$o1$g1$t1770804806$j43$l0$h0",
+    "domain": ".swiggy.com",
+    "path": "/",
+    "expires": 1805364806.414918,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_ga_VEG1HFE5VZ",
+    "value": "GS2.1.s1770804251$o1$g1$t1770804806$j42$l0$h0",
+    "domain": ".swiggy.com",
+    "path": "/",
+    "expires": 1805364806.479953,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "aws-waf-token",
+    "value": "75f364c2-2899-4d85-a784-be52c0385909:BQoAn0FGmdiWAAAA:PyPd/ZPDhEQ3XtlM3I5Le/b5HDgN6RkrGFQb0spICOWG6gYHMBpnguxawS8hfrJ/g+qqze9zY6inFI4A3TbDg+Ntt/g6GNZM59SJXDAsM5VEHbxYsuuVuGjyEBrEb3oJdoNoym4wWUWZUyXbJUm1y5UEWds1vDm3UuoKV0of8enW6DWrRFyB8eosSA8fFYjH9738THpyn0bGjPSArA8PcVxzhUTZNZXQmI2OWKKWmDiha9BH5wP2P0YGYl4NoiwwVjNfA6s=",
+    "domain": ".www.swiggy.com",
+    "path": "/",
+    "expires": 1771150408,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  }
+]

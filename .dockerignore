@@ -1,0 +1,16 @@
+__pycache__
+*.pyc
+.pw-profile
+config.json
+cookies.json
+cookies.txt
+stores_by_pincode.json
+*.har
+response_*.json
+item_api_*.json
+item_page_*.json
+stock_check_*.txt
+verify_*.png
+*.bat
+*.md
+api_dumps

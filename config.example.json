@@ -1,0 +1,26 @@
+{
+  "pincodes": [
+    "110016"
+  ],
+  "products": [
+    {
+      "id": "YI28PVW4VI",
+      "label": "Product 1"
+    },
+    {
+      "id": "6V9XEHZZG4",
+      "label": "Product 2"
+    }
+  ],
+  "poll_seconds": 300,
+  "auth": {
+    "cookie": ""
+  },
+  "store_overrides": {
+    "110016": {
+      "storeId": "1404584",
+      "primaryStoreId": "1404584",
+      "secondaryStoreId": "1398755"
+    }
+  }
+}

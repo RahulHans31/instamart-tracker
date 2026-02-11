@@ -1,0 +1,487 @@
+{
+  "110001": {
+    "storeId": "1062419",
+    "primaryStoreId": "1062419",
+    "secondaryStoreId": "1386719"
+  },
+  "110002": {
+    "storeId": "1386719",
+    "primaryStoreId": "1386719",
+    "secondaryStoreId": ""
+  },
+  "110003": {
+    "storeId": "1383851",
+    "primaryStoreId": "1383851",
+    "secondaryStoreId": ""
+  },
+  "110004": {
+    "storeId": "1062419",
+    "primaryStoreId": "1062419",
+    "secondaryStoreId": ""
+  },
+  "110005": {
+    "storeId": "1381835",
+    "primaryStoreId": "1381835",
+    "secondaryStoreId": "1403207"
+  },
+  "110006": {
+    "storeId": "1386719",
+    "primaryStoreId": "1386719",
+    "secondaryStoreId": ""
+  },
+  "110007": {
+    "storeId": "1402052",
+    "primaryStoreId": "1402052",
+    "secondaryStoreId": "1403207"
+  },
+  "110008": {
+    "storeId": "1229997",
+    "primaryStoreId": "1229997",
+    "secondaryStoreId": "1403311"
+  },
+  "110009": {
+    "storeId": "1402053",
+    "primaryStoreId": "1402053",
+    "secondaryStoreId": ""
+  },
+  "110010": {
+    "storeId": "1401654",
+    "primaryStoreId": "1401654",
+    "secondaryStoreId": ""
+  },
+  "110011": {
+    "storeId": "1404584",
+    "primaryStoreId": "1404584",
+    "secondaryStoreId": ""
+  },
+  "110012": {
+    "storeId": "1403311",
+    "primaryStoreId": "1403311",
+    "secondaryStoreId": ""
+  },
+  "110013": {
+    "storeId": "1382494",
+    "primaryStoreId": "1382494",
+    "secondaryStoreId": ""
+  },
+  "110014": {
+    "storeId": "1382494",
+    "primaryStoreId": "1382494",
+    "secondaryStoreId": "1387704"
+  },
+  "110015": {
+    "storeId": "1261842",
+    "primaryStoreId": "1261842",
+    "secondaryStoreId": "1400924"
+  },
+  "110016": {
+    "storeId": "1404841",
+    "primaryStoreId": "1404841",
+    "secondaryStoreId": "1398755"
+  },
+  "110017": {
+    "storeId": "1399700",
+    "primaryStoreId": "1399700",
+    "secondaryStoreId": ""
+  },
+  "110018": {
+    "storeId": "1099457",
+    "primaryStoreId": "1099457",
+    "secondaryStoreId": "1400548"
+  },
+  "110019": {
+    "storeId": "1389690",
+    "primaryStoreId": "1389690",
+    "secondaryStoreId": ""
+  },
+  "110020": {
+    "storeId": "1389690",
+    "primaryStoreId": "1389690",
+    "secondaryStoreId": ""
+  },
+  "110021": {
+    "storeId": "1404584",
+    "primaryStoreId": "1404584",
+    "secondaryStoreId": ""
+  },
+  "110022": {
+    "storeId": "810368",
+    "primaryStoreId": "810368",
+    "secondaryStoreId": ""
+  },
+  "110023": {
+    "storeId": "1404584",
+    "primaryStoreId": "1404584",
+    "secondaryStoreId": "1398755"
+  },
+  "110024": {
+    "storeId": "1382494",
+    "primaryStoreId": "1382494",
+    "secondaryStoreId": ""
+  },
+  "110025": {
+    "storeId": "1404675",
+    "primaryStoreId": "1404675",
+    "secondaryStoreId": "1387704"
+  },
+  "110026": {
+    "storeId": "649851",
+    "primaryStoreId": "649851",
+    "secondaryStoreId": ""
+  },
+  "110027": {
+    "storeId": "1386535",
+    "primaryStoreId": "1386535",
+    "secondaryStoreId": "1099457"
+  },
+  "110028": {
+    "storeId": "1403311",
+    "primaryStoreId": "1403311",
+    "secondaryStoreId": ""
+  },
+  "110030": {
+    "storeId": "1394450",
+    "primaryStoreId": "1394450",
+    "secondaryStoreId": ""
+  },
+  "110031": {
+    "storeId": "1099459",
+    "primaryStoreId": "1099459",
+    "secondaryStoreId": ""
+  },
+  "110032": {
+    "storeId": "1403179",
+    "primaryStoreId": "1403179",
+    "secondaryStoreId": ""
+  },
+  "110033": {
+    "storeId": "1404755",
+    "primaryStoreId": "1404755",
+    "secondaryStoreId": ""
+  },
+  "110034": {
+    "storeId": "1404596",
+    "primaryStoreId": "1404596",
+    "secondaryStoreId": ""
+  },
+  "110035": {
+    "storeId": "1402052",
+    "primaryStoreId": "1402052",
+    "secondaryStoreId": "1400924"
+  },
+  "110037": {
+    "storeId": "1399699",
+    "primaryStoreId": "1399699",
+    "secondaryStoreId": ""
+  },
+  "110038": {
+    "storeId": "1404592",
+    "primaryStoreId": "1404592",
+    "secondaryStoreId": ""
+  },
+  "110041": {
+    "storeId": "1400967",
+    "primaryStoreId": "1400967",
+    "secondaryStoreId": ""
+  },
+  "110042": {
+    "storeId": "1404620",
+    "primaryStoreId": "1404620",
+    "secondaryStoreId": ""
+  },
+  "110043": {
+    "storeId": "1384143",
+    "primaryStoreId": "1384143",
+    "secondaryStoreId": ""
+  },
+  "110044": {
+    "storeId": "1402248",
+    "primaryStoreId": "1402248",
+    "secondaryStoreId": ""
+  },
+  "110045": {
+    "storeId": "1401649",
+    "primaryStoreId": "1401649",
+    "secondaryStoreId": ""
+  },
+  "110046": {
+    "storeId": "1401649",
+    "primaryStoreId": "1401649",
+    "secondaryStoreId": ""
+  },
+  "110047": {
+    "storeId": "1380623",
+    "primaryStoreId": "1380623",
+    "secondaryStoreId": ""
+  },
+  "110048": {
+    "storeId": "1386948",
+    "primaryStoreId": "1386948",
+    "secondaryStoreId": ""
+  },
+  "110049": {
+    "storeId": "1398755",
+    "primaryStoreId": "1398755",
+    "secondaryStoreId": ""
+  },
+  "110051": {
+    "storeId": "1099459",
+    "primaryStoreId": "1099459",
+    "secondaryStoreId": ""
+  },
+  "110052": {
+    "storeId": "1400547",
+    "primaryStoreId": "1400547",
+    "secondaryStoreId": "1402052"
+  },
+  "110054": {
+    "storeId": "1404594",
+    "primaryStoreId": "1404594",
+    "secondaryStoreId": ""
+  },
+  "110055": {
+    "storeId": "1062419",
+    "primaryStoreId": "1062419",
+    "secondaryStoreId": "1403207"
+  },
+  "110056": {
+    "storeId": "1404450",
+    "primaryStoreId": "1404450",
+    "secondaryStoreId": ""
+  },
+  "110057": {
+    "storeId": "810368",
+    "primaryStoreId": "810368",
+    "secondaryStoreId": "1386536"
+  },
+  "110058": {
+    "storeId": "762550",
+    "primaryStoreId": "762550",
+    "secondaryStoreId": "1401654"
+  },
+  "110059": {
+    "storeId": "1387705",
+    "primaryStoreId": "1387705",
+    "secondaryStoreId": "1400548"
+  },
+  "110060": {
+    "storeId": "1381835",
+    "primaryStoreId": "1381835",
+    "secondaryStoreId": "1403207"
+  },
+  "110061": {
+    "storeId": "1404604",
+    "primaryStoreId": "1404604",
+    "secondaryStoreId": ""
+  },
+  "110062": {
+    "storeId": "1399700",
+    "primaryStoreId": "1399700",
+    "secondaryStoreId": ""
+  },
+  "110063": {
+    "storeId": "1404450",
+    "primaryStoreId": "1404450",
+    "secondaryStoreId": ""
+  },
+  "110064": {
+    "storeId": "1401654",
+    "primaryStoreId": "1401654",
+    "secondaryStoreId": ""
+  },
+  "110066": {
+    "storeId": "1404584",
+    "primaryStoreId": "1404584",
+    "secondaryStoreId": ""
+  },
+  "110067": {
+    "storeId": "810368",
+    "primaryStoreId": "810368",
+    "secondaryStoreId": ""
+  },
+  "110069": {
+    "storeId": "1386719",
+    "primaryStoreId": "1386719",
+    "secondaryStoreId": ""
+  },
+  "110070": {
+    "storeId": "1386536",
+    "primaryStoreId": "1386536",
+    "secondaryStoreId": ""
+  },
+  "110074": {
+    "storeId": "1394450",
+    "primaryStoreId": "1394450",
+    "secondaryStoreId": ""
+  },
+  "110075": {
+    "storeId": "1402457",
+    "primaryStoreId": "1402457",
+    "secondaryStoreId": ""
+  },
+  "110076": {
+    "storeId": "1404675",
+    "primaryStoreId": "1404675",
+    "secondaryStoreId": ""
+  },
+  "110077": {
+    "storeId": "1382871",
+    "primaryStoreId": "1382871",
+    "secondaryStoreId": ""
+  },
+  "110078": {
+    "storeId": "1404610",
+    "primaryStoreId": "1404610",
+    "secondaryStoreId": ""
+  },
+  "110080": {
+    "storeId": "1399700",
+    "primaryStoreId": "1399700",
+    "secondaryStoreId": ""
+  },
+  "110082": {
+    "storeId": "1404620",
+    "primaryStoreId": "1404620",
+    "secondaryStoreId": ""
+  },
+  "110083": {
+    "storeId": "1404165",
+    "primaryStoreId": "1404165",
+    "secondaryStoreId": ""
+  },
+  "110084": {
+    "storeId": "1402053",
+    "primaryStoreId": "1402053",
+    "secondaryStoreId": ""
+  },
+  "110085": {
+    "storeId": "1062023",
+    "primaryStoreId": "1062023",
+    "secondaryStoreId": ""
+  },
+  "110086": {
+    "storeId": "1404165",
+    "primaryStoreId": "1404165",
+    "secondaryStoreId": ""
+  },
+  "110087": {
+    "storeId": "1403208",
+    "primaryStoreId": "1403208",
+    "secondaryStoreId": ""
+  },
+  "110088": {
+    "storeId": "1400547",
+    "primaryStoreId": "1400547",
+    "secondaryStoreId": ""
+  },
+  "110089": {
+    "storeId": "1404620",
+    "primaryStoreId": "1404620",
+    "secondaryStoreId": ""
+  },
+  "110090": {
+    "storeId": "1402249",
+    "primaryStoreId": "1402249",
+    "secondaryStoreId": ""
+  },
+  "110091": {
+    "storeId": "1404576",
+    "primaryStoreId": "1404576",
+    "secondaryStoreId": ""
+  },
+  "110092": {
+    "storeId": "1230886",
+    "primaryStoreId": "1230886",
+    "secondaryStoreId": "1403206"
+  },
+  "110093": {
+    "storeId": "1388689",
+    "primaryStoreId": "1388689",
+    "secondaryStoreId": ""
+  },
+  "110094": {
+    "storeId": "1380671",
+    "primaryStoreId": "1380671",
+    "secondaryStoreId": "1403179"
+  },
+  "110095": {
+    "storeId": "1388689",
+    "primaryStoreId": "1388689",
+    "secondaryStoreId": "1403179"
+  },
+  "110096": {
+    "storeId": "1386943",
+    "primaryStoreId": "1386943",
+    "secondaryStoreId": "1395430"
+  },
+  "110097": {
+    "storeId": "1398757",
+    "primaryStoreId": "1398757",
+    "secondaryStoreId": ""
+  },
+  "122002": {
+    "storeId": "1239163",
+    "primaryStoreId": "1239163",
+    "secondaryStoreId": ""
+  },
+  "122003": {
+    "storeId": "1400549",
+    "primaryStoreId": "1400549",
+    "secondaryStoreId": ""
+  },
+  "122004": {
+    "storeId": "1389006",
+    "primaryStoreId": "1389006",
+    "secondaryStoreId": ""
+  },
+  "122005": {
+    "storeId": "1382659",
+    "primaryStoreId": "1382659",
+    "secondaryStoreId": ""
+  },
+  "122008": {
+    "storeId": "1401254",
+    "primaryStoreId": "1401254",
+    "secondaryStoreId": ""
+  },
+  "122009": {
+    "storeId": "1239163",
+    "primaryStoreId": "1239163",
+    "secondaryStoreId": "762551"
+  },
+  "122010": {
+    "storeId": "1404592",
+    "primaryStoreId": "1404592",
+    "secondaryStoreId": "1401254"
+  },
+  "122015": {
+    "storeId": "1398757",
+    "primaryStoreId": "1398757",
+    "secondaryStoreId": "1394451"
+  },
+  "122016": {
+    "storeId": "1398757",
+    "primaryStoreId": "1398757",
+    "secondaryStoreId": ""
+  },
+  "122017": {
+    "storeId": "1404604",
+    "primaryStoreId": "1404604",
+    "secondaryStoreId": "1382659"
+  },
+  "122018": {
+    "storeId": "1389633",
+    "primaryStoreId": "1389633",
+    "secondaryStoreId": "1398454"
+  },
+  "122052": {
+    "storeId": "1401469",
+    "primaryStoreId": "1401469",
+    "secondaryStoreId": ""
+  },
+  "132001": {
+    "storeId": "1403556",
+    "primaryStoreId": "1403556",
+    "secondaryStoreId": ""
+  }
+}
